@@ -67,6 +67,4 @@ After the Planar Schism some native Palolokong lineages were no longer found in 
 
 ### Culture
 
-[^1]: Pre Planar Schism
-
-
+![[Palolokong Map 11-16-26.png]]

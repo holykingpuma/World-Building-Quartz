@@ -1,8 +1,8 @@
-The scattered Islands that make up the Archipelago in the ocean of Kra are collectively known as [[Ur-Deities|Palolokong]].
+The scattered Islands that make up the Archipelago in the ocean of Kra are collectively known as [[Palolokong (Deity) | Palolokong]]. Its name comes from the myth of the winged serpent bearing the same name and was chosen by the early inhabitants of the land.
 
 Splintering from the primary continent of [[Mor-Thir]] after the [[Cataclysm]] brought about by the [[First People]] approximately 50 ± 0.2 Ma pPS[^1] the various islands that make up the archipelago drifted across the ocean to eventually settle on the opposite side of the planet. As part of the [[Second Awakening]] the [[Realm of Shadow]] was interposed between the material plane closest to Palolokong and the [[Fae Realm]] which was placed nearest to Mor-Thir.
 
-Unlike its sister land mass Palolokong did not become populated by denizens of the highly [[magic]] infused plane of existence that buffered it from the chaos of the plane of magic made by the First People during the [[First Awakening]]. This meant that the inhabitants of the archipelago were uniquely human with only occasional instances of [[Fae touched]] lineages appearing across the islands. The second primary difference between Palolokong and Mor-Thir is the existence of [[Ur-Deities]] that do not rely on the faith of their followers for material existence. Lastly Palolokong, as compared with Mor-Thir, has access to wellsprings of raw magic but does not have a miasmic permeation of magic across the land.
+Unlike its sister land mass Palolokong did not become populated by denizens of the highly [[magic]] infused plane of existence that buffered it from the chaos of the plane of magic made by the First People during the [[First Awakening]]. This meant that the inhabitants of the archipelago were uniquely human with only occasional instances of [[Fae touched]] lineages appearing across the islands. The second primary difference between Palolokong and Mor-Thir is the existence of [[Ur-Dieties]] that do not rely on the faith of their followers for material existence. Lastly Palolokong, as compared with Mor-Thir, has access to wellsprings of raw magic but does not have a miasmic permeation of magic across the land.
 ### History
 
 ##### PreHistory 
@@ -24,7 +24,7 @@ Though documented history in Palolokong only begins some 0.01 Ma years pPS histo
 
 Preoccupation with internal affairs kept the Fiends of the Realm of Shadow unaware of life on Palolokong for millions of years until approximately 4 to 3 Ma years pPS when [[Humanoids]] first became recognized by the Ur-Dieties as potential threats. The acknowledgement by the Ur-Dieites signaled to the Fiends of the Realm of Shadow that there were creatures on the material plane capable of being influenced that might expand the ease of access between the Realm of Shadow and the material plane. As it stood, the lack of miasmic web of magic across Palolokong and the guarding of magic [[Wellsprings]] by Ur-Dieties meant that Fiends had extremely limited access to the material plane. Humanoids, capable of influence, could be contacted and brought into contracts with Fiends that wished to move operations into the material plane.
 
-Slow interactions between Humanoids and Fiends occurred alongside Ur-Diety influence on burgeoning Humanoid civilizations and the birth of [[Nu-Deities]] formed from collective belief. From 1 Ma to ~0.3 Ma years pPS the three intense magical forces shaped the Humanoid populations of Palolokong leading to the formation of the [[High Kingdoms]] on the outer islands of the archipelago.
+Slow interactions between Humanoids and Fiends occurred alongside Ur-Diety influence on burgeoning Humanoid civilizations and the birth of [[Nu-Dieties]] formed from collective belief. From 1 Ma to ~0.3 Ma years pPS the three intense magical forces shaped the Humanoid populations of Palolokong leading to the formation of the [[High Kingdoms]] on the outer islands of the archipelago.
 
 Written records by and of Humanoid civilizations date as far back as 0.01 Ma years pPS and continue through to the [[Planar Schism]] detailing the complicated history of the High Kingdoms, the [[Mechanist Wars of Independence]] beginning in the year 1242 pPS, the formation of the [[Great Green]] and the [[Weather Society]] in 1001 pPS, the [[Last Wars of the Kingdoms]] beginning in 871 pPS and the [[Age of Peace]] closing out the remaining 500 years pre Planar Schism.
 ##### Planar Schism
@@ -43,21 +43,23 @@ As a whole the current age of Palolokong is still one of peace despite the signi
 
 ### Geography
 
-Palolokong's geography is highly varied. Made up of five primary super-islands, bordering on continents, that surround the many smaller islands of the archipelago it ranges from Alpine climates in the south to tropics in the interior and tropical highlands in the north. 
+Palolokong’s geography is highly varied. Made up of five primary super-islands, bordering on continents, that surround the many smaller islands of the archipelago it ranges from Alpine climates in the south to tropics in the interior and tropical highlands in the north.
 
 The super-islands to the west, south, and south east have large mountain ranges that follow the curve of the land and block cold ocean winds from entering into the center of the archipelago. The narrowing of colder ocean currents into the spaces between the southerly super islands means that the interior and northern islands are primarily tropical with distinct dry and wet seasons that coincide with the mixing of warm and cold ocean currents from the north and south respectively meeting in the middle of the archipelago and creating heavy rainfall.
 
-Despite the tropical interior of the archipelago, the inner side of the southerly super-islands are marked by hot dry summers and cool wet winters making them a favorable agricultural climate for grains. Moving from the inside out, the climate of the southern super-islands transitions to a temperate rainforest on the inner facing mountainsides and shifts to an alpine climate on the exterior mountain face. The cold dry alpine climate of the ocean facing mountains of the super-islands makes it a prime place for growing juniper orchards that the people of Palolokong harvest the berries of to turn into a variety of Juniper based alchohol products.
+Despite the tropical interior of the archipelago, the inner side of the southerly super-islands are marked by hot dry summers and cool wet winters making them a favorable agricultural climate for grains. Moving from the inside out, the climate of the southern super-islands transitions to a temperate rainforest on the inner facing mountainsides and shifts to an alpine climate on the exterior mountain face. The cold dry alpine climate of the ocean facing mountains of the super-islands makes it a prime place for growing juniper orchards that the people of Palolokong harvest the berries of to turn into a variety of Juniper based alcohol products.
 
-#### Environment
+Going in clockwise order starting at 12 o'clock the super-islands of Palolokong are called: Muna, Mansi, Pavati, [[Soyala]], Vert
+
+### Environment
 
 ### Politics
 
 ### Economy
 
-Taking queues from the Age of Peace, the current economic system in Palolokong primarily functions around a loose monetary system of "individuated worth" where goods and services are paid for with pebs based on the buyers sense of personal value rather than the sellers. Pebs exist 'digitally' within the aggregate city states throughout the archipelago and are converted to physical tokens or vice versa whensoever needed. 
+Taking queues from the Age of Peace, the current economic system in Palolokong primarily functions around a loose monetary system of “individuated worth” where goods and services are paid for with pebs based on the buyers sense of personal value rather than the sellers. Pebs exist ‘digitally’ within the aggregate city states throughout the archipelago and are converted to physical tokens or vice versa whensoever needed.
 
-Outside of the city states the systems of "individuated worth" still largely hold, but are mixed with barter and favor based trade systems. This blend of economic systems presents some challenges but as a whole functions fairly well and keeps the larger cultural values of inter-dependence intact.
+Outside of the city states the systems of “individuated worth” still largely hold, but are mixed with barter and favor based trade systems. This blend of economic systems presents some challenges but as a whole functions fairly well and keeps the larger cultural values of inter-dependence intact.
 
 ### Demographics
 
@@ -65,6 +67,6 @@ Prior to the Planar Schism Palolokong was predominately populated by humans with
 
 After the Planar Schism some native Palolokong lineages were no longer found in the archipelago and a large influx of fae-touched ethnic groups suddenly appearing from Mor-Thir. Though the primary population is still largely human Palolokong has increased in ethinc and cultural diversity creating a variety of challenges and opportunities.
 
-### Culture
+[^1]: Pre Planar Schism
 
-![[Palolokong Map 11-16-26.png]]
+
